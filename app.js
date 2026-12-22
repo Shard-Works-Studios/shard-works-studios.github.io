@@ -1,5 +1,5 @@
 /*
- * Shard Works Studio — downloads hub.
+ * Shard Works Studios — downloads hub.
  *
  * Every product card is driven by the PRODUCTS list below. To add a product or
  * point one at a different repo, edit this list (and add a matching card with

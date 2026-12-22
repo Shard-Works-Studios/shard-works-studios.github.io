@@ -1,11 +1,12 @@
-# Shard Works Studio — Official Downloads
+# Shard Works Studios — Official Downloads
 
 Live site: https://shardscape-studio.github.io
 
-A single, static downloads page for everything Shard Works Studio ships:
+A single, static page for everything Shard Works Studios ships:
 
 - **Off-Brand Studio** — lightweight Rust live broadcaster for Linux (Windows and macOS coming soon).
 - **Shardfall** — painterly fantasy MMO-lite; Windows and Linux launcher.
+- **Shardscape: Living World** — sci-fi high-fantasy action RPG, played in the browser on Spawn (static "Play on Spawn" link, no release lookup).
 
 ## How it works
 
