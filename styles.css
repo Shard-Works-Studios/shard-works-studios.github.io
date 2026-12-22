@@ -234,3 +234,5 @@ main { flex: 1; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.footer-links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
