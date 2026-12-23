@@ -4,11 +4,11 @@ Live site: https://shard-works-studios.github.io
 
 A single, static page for everything Shard Works Studios ships:
 
-- **Shardscape: Living World** — action RPG, played in the browser on Spawn.
+- **Shardscape: Living World** — browser RPG, played in the browser on Spawn with zero download.
 - **Shard City Stories: Neon Lights** — solo story game, played in the browser on Spawn.
 - **Shardzone** — battle royale in development; playtesters wanted.
 - **Shardfall (Alpha-In Development)** — painterly fantasy MMO-lite; Windows and Linux launcher.
-- **Off-Brand Studio** — lightweight Rust live broadcaster for Linux (Windows and macOS coming soon).
+- **Off-Brand Studio** — lightweight Rust live broadcaster for Linux (Windows and macOS coming soon). Website: [offbrandstreamertools.stream](https://offbrandstreamertools.stream) — multistreaming tools with combined chat, TTS, overlays, and chargeback-protected tips across Kick, Rumble, Twitch, YouTube & X.
 - **OBSTcut** — browser-based video editor; source at [MattDank3eyes/openreel-video](https://github.com/MattDank3eyes/openreel-video).
 
 ## How it works
