@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0b0c">
-  <meta name="description" content="Official games and apps from Shard Works Studios: Shardscape and Shard City Stories on Spawn, Shardzone, Shardfall (Alpha-In Development), Off-Brand Studio, and OBSTcut.">
+  <meta name="description" content="Official games and apps from Shard Works Studios: Shardscape (browser RPG) and Shard City Stories on Spawn, Shardzone, Shardfall (Alpha-In Development), Off-Brand Studio, and OBSTcut.">
   <title>Shard Works Studios — Apps &amp; Games</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -48,6 +48,15 @@
       </a>
     </aside>
 
+    <aside class="spawn-app obst-site" aria-label="Off-Brand Studio website">
+      <p class="spawn-app-text"><strong>Off-Brand Studio</strong> <span>Matt's lightweight Rust broadcaster and multistreaming tools. Combined chat, TTS, overlays, and chargeback-protected tips across Kick, Rumble, Twitch, YouTube &amp; X.</span></p>
+      <a class="btn btn-primary" href="https://offbrandstreamertools.stream" target="_blank" rel="noopener">
+        <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 13 13 7M8.5 7H13v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-label>Open Off-Brand Studio</span>
+        <span class="btn-meta">offbrandstreamertools.stream</span>
+      </a>
+    </aside>
+
     <section id="games" class="block" aria-labelledby="games-title">
       <header class="block-head">
         <h2 id="games-title">Games</h2>
@@ -68,13 +77,13 @@
               </svg>
             </div>
             <div class="card-titles">
-              <p class="kicker">Action RPG</p>
+              <p class="kicker">Browser RPG</p>
               <h3 id="shardscape-title">Shardscape: <span class="nowrap">Living World</span></h3>
             </div>
             <span class="badge badge-live">Live on Spawn</span>
           </div>
 
-          <p class="desc">An action MMORPG under the Aether Beacon. Ride out of Gearhaven and fight alongside strangers when the Eiko break through.</p>
+          <p class="desc">A browser RPG under the Aether Beacon. Played in the browser with zero download. Ride out of Gearhaven and fight alongside strangers when the Eiko break through.</p>
 
           <ul class="platforms" aria-label="Platforms">
             <li class="chip chip-on">Browser</li>
@@ -225,10 +234,57 @@
     <section id="downloads" class="block" aria-labelledby="downloads-title">
       <header class="block-head">
         <h2 id="downloads-title">Apps &amp; Downloads</h2>
-        <p>Latest release, straight from GitHub</p>
+        <p>Studio tools and the latest GitHub releases</p>
       </header>
 
       <div class="grid" aria-label="Apps and downloads">
+
+        <!-- Off-Brand Studio website -->
+        <article class="card" data-product="obst-site" aria-labelledby="obst-site-title">
+          <div class="card-head">
+            <div class="glyph" aria-hidden="true">
+              <svg viewBox="0 0 48 48" focusable="false">
+                <rect x="6" y="10" width="36" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M20 37h8M24 34v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <circle cx="24" cy="22" r="4.5" fill="currentColor" opacity=".85"/>
+                <circle cx="36.5" cy="15.5" r="1.6" fill="currentColor" opacity=".5"/>
+              </svg>
+            </div>
+            <div class="card-titles">
+              <p class="kicker">Stream tools</p>
+              <h3 id="obst-site-title">Off-Brand Studio</h3>
+            </div>
+            <span class="badge badge-live">Website</span>
+          </div>
+
+          <p class="desc">Matt's lightweight Rust broadcaster and multistreaming tools: combined chat, TTS, overlays, and chargeback-protected tips across Kick, Rumble, Twitch, YouTube &amp; X.</p>
+
+          <ul class="platforms" aria-label="Platforms">
+            <li class="chip chip-on">Kick</li>
+            <li class="chip chip-on">Rumble</li>
+            <li class="chip chip-on">Twitch</li>
+            <li class="chip chip-on">YouTube</li>
+            <li class="chip chip-on">X</li>
+          </ul>
+
+          <div class="actions">
+            <a class="btn btn-primary" href="https://offbrandstreamertools.stream" target="_blank" rel="noopener">
+              <svg class="btn-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 13 13 7M8.5 7H13v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-label>Open site</span>
+              <span class="btn-meta">Website</span>
+            </a>
+          </div>
+
+          <dl class="meta">
+            <div><dt>Website</dt><dd>Live site</dd></div>
+            <div><dt>Install</dt><dd>None</dd></div>
+            <div><dt>Runs in</dt><dd>Browser</dd></div>
+          </dl>
+
+          <div class="card-foot">
+            <a href="https://offbrandstreamertools.stream" target="_blank" rel="noopener">offbrandstreamertools.stream<span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
 
         <!-- Off-Brand Studio -->
         <article class="card" data-product="offbrand" aria-labelledby="offbrand-title">
@@ -278,6 +334,7 @@
 
           <div class="card-foot">
             <a data-field="releases" href="https://github.com/Shard-Works-Studios/Off-Brand-Stream-Tools-Releases/releases" rel="noopener">All releases<span aria-hidden="true"> ↗</span></a>
+            <a href="https://offbrandstreamertools.stream" target="_blank" rel="noopener">Website<span aria-hidden="true"> ↗</span></a>
             <span class="status" data-field="status" aria-live="polite"></span>
           </div>
         </article>
@@ -419,6 +476,7 @@
       </header>
 
       <ul class="channels">
+        <li><a href="https://offbrandstreamertools.stream" rel="noopener"><span class="ch-name">Off-Brand Studio</span><span class="ch-handle">offbrandstreamertools.stream</span></a></li>
         <li><a href="https://github.com/Shard-Works-Studios" rel="noopener"><span class="ch-name">GitHub</span><span class="ch-handle">Shard-Works-Studios</span></a></li>
         <li><a href="https://x.com/MattDank3eyes" rel="noopener"><span class="ch-name">X</span><span class="ch-handle">@MattDank3eyes</span></a></li>
         <li><a href="https://kick.com/mattdank3eyes" rel="noopener"><span class="ch-name">Kick</span><span class="ch-handle">mattdank3eyes</span></a></li>

@@ -293,6 +293,8 @@ main { flex: 1; }
 .spawn-app-text strong { font-weight: 600; margin-right: 6px; }
 .spawn-app-text span { color: var(--text-3); }
 .spawn-app .btn { min-height: 44px; flex: none; }
+.obst-site { border-color: var(--accent-line); background: var(--accent-soft); }
+.obst-site .spawn-app-text span { color: var(--text-2); }
 @media (max-width: 640px) {
   .spawn-app { flex-direction: column; align-items: stretch; padding: 16px; }
 }
