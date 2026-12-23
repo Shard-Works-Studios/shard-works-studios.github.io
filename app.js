@@ -8,7 +8,7 @@
 const PRODUCTS = [
   {
     id: "offbrand",
-    repo: "Shardscape-Studio/Off-Brand-Stream-Tools-Releases",
+    repo: "Shard-Works-Studios/Off-Brand-Stream-Tools-Releases",
     // Only releases whose tag starts with this prefix count (they are pre-releases).
     tagPrefix: "broadcaster-alpha-",
     // Download buttons, in display order. The first one that exists is styled primary.
@@ -22,7 +22,7 @@ const PRODUCTS = [
   },
   {
     id: "shardfall",
-    repo: "Shardscape-Studio/Shardfall-Releases",
+    repo: "Shard-Works-Studios/Shardfall-Releases",
     tagPrefix: "v",
     downloads: [
       { platform: "windows", label: "Launcher for Windows", meta: ".exe", match: /^ShardfallLauncher\.exe$/i },

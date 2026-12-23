@@ -1,6 +1,6 @@
 # Shard Works Studios — Official Downloads
 
-Live site: https://shardscape-studio.github.io
+Live site: https://shard-works-studios.github.io
 
 A single, static page for everything Shard Works Studios ships:
 
