@@ -30,6 +30,15 @@ const PRODUCTS = [
     ],
     checksumPlatform: "windows",
   },
+  {
+    id: "chatterbox",
+    repo: "Shard-Works-Studios/Off-Brand-Stream-Tools-Releases",
+    tagPrefix: "chatterbox-",
+    downloads: [
+      { platform: "linux", label: "Download for Linux", meta: "AppImage · x86_64", match: /^Chatterbox-.*\.AppImage$/i },
+    ],
+    checksumPlatform: "linux",
+  },
 ];
 
 const API = "https://api.github.com/repos/";
